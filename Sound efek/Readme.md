@@ -1,0 +1,1 @@
+gunakan sound sesuai narasi
